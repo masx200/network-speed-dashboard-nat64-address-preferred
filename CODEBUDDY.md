@@ -41,7 +41,7 @@ npm run preview
 
 ```bash
 # HTTP/3 connectivity testing with DoH
-go run host_connectivity_check.go -verbose -dohip 104.21.95.9 --doh-url https://deno-dns-over-https-server.g18uibxgnb.de5.net/
+go run host_connectivity_check.go -verbose -dohip 104.21.95.9 --doh-url https://61919494499.security.cloudflare-dns.com/dns-query
 
 # NAT64/DNS64 service testing
 go run nat64.go -verbose -services nat64-services.json -targets test-targets.json

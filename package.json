@@ -8,7 +8,7 @@
     "format": "deno fmt",
     "fetch": "python cf_ip_extractor.py",
     "extract": "node ip-info.js && node merge-cloudflare-ips.js",
-    "check": "node ip-info.js && go run -v  host_connectivity_check.go -verbose  -dohip 104.21.95.9 --doh-url https://deno-dns-over-https-server.g18uibxgnb.de5.net/",
+    "check": "node ip-info.js && go run -v  host_connectivity_check.go -verbose  -dohip 104.21.95.9 --doh-url https://61919494499.security.cloudflare-dns.com/dns-query",
     "start": "node ip-info.js && node generate-test-report.js",
     "clean": "node clean-reports.js",
     "merge-results": "node merge-connectivity-results.js",

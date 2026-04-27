@@ -56,14 +56,14 @@ go run nat64.go -verbose
 go run nat64.go -services nat64-services.json -targets test-targets.json -concurrency 10
 
 # 指定 DoH 服务器
-go run nat64.go -dohip 104.21.95.9 -doh-url https://deno-dns-over-https-server.g18uibxgnb.de5.net/
+go run nat64.go -dohip 104.21.95.9 -doh-url https://61919494499.security.cloudflare-dns.com/dns-query
 ```
 
 ### 运行 HTTP/3 连通性测试
 
 ```bash
 # 运行连通性测试
-go run host_connectivity_check.go -verbose -dohip 104.21.95.9 --doh-url https://deno-dns-over-https-server.g18uibxgnb.de5.net/
+go run host_connectivity_check.go -verbose -dohip 104.21.95.9 --doh-url https://61919494499.security.cloudflare-dns.com/dns-query
 
 # 指定并发数和超时
 go run host_connectivity_check.go -concurrency 20 -timeout 15

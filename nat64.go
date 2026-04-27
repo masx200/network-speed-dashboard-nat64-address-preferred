@@ -98,7 +98,7 @@ func main() {
 		fmt.Fprintf(os.Stderr, "\n示例:\n")
 		fmt.Fprintf(os.Stderr, "  %s -verbose -services custom-services.json\n", os.Args[0])
 		fmt.Fprintf(os.Stderr, "  %s -concurrency 10 -timeout 15\n", os.Args[0])
-		fmt.Fprintf(os.Stderr, "  %s -dohip 104.21.95.9 -doh-url https://deno-dns-over-https-server.g18uibxgnb.de5.net/\n", os.Args[0])
+		fmt.Fprintf(os.Stderr, "  %s -dohip 104.21.95.9 -doh-url https://61919494499.security.cloudflare-dns.com/dns-query\n", os.Args[0])
 		os.Exit(1)
 	}
 
