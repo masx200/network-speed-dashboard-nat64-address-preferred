@@ -62,7 +62,7 @@ features = [ "dnssec-ring" ]
 
 
 [dependencies.hickory-proto]
-version = "0.25.2"
+version = "0.26.1"
 features = [ "dnssec-ring" ]
 
 
